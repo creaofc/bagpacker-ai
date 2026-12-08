@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# Environment variables & secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local Docker n8n persistent data
+docker/n8n_data/
+
+# Logs & OS files
+*.log
+.DS_Store
